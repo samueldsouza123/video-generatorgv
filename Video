@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image to Video AI</title>
+</head>
+<body>
+  <h2>Image to Video Generator</h2>
+
+  <input type="file" id="image" accept="image/*">
+  <br><br>
+
+  <img id="preview" width="300" style="display:none;">
+  <br><br>
+
+  <button onclick="generate()">Generate Video</button>
+
+  <script>
+    const input = document.getElementById("image");
+    const preview = document.getElementById("preview");
+
+    input.onchange = () => {
+      const file = input.files[0];
+      preview.src = URL.createObjectURL(file);
+      preview.style.display = "block";
+    };
+
+    function generate() {
+      alert("Connect this button to an AI video API such as Kling, Runway, or Google Veo.");
+    }
+  </script>
+</body>
+</html>
